@@ -45,6 +45,6 @@ Makine öğrenmesi algoritmalarından LLM uygulamalarına kadar geniş bir yelpa
 www.linkedin.com/in/harun-çelik-5aa941407)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:haruncelik005@gmail.com)
 
-💼 Staj fırsatları için iletişime geçmekten memnuniyet duyarım!
+
 
 
